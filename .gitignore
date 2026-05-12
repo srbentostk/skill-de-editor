@@ -1,0 +1,3 @@
+references/formatos/*/exemplos/*.json
+.DS_Store
+*.log

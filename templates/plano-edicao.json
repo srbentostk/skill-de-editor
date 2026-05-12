@@ -1,0 +1,35 @@
+{
+  "titulo": "",
+  "formato_criativo": "",
+  "duracao_estimada_segundos": 0,
+  "ferramenta_alvo": "",
+  "elemento_viciante_dominante": "",
+  "cortes": [
+    {
+      "trecho": "",
+      "inicio_segundos": 0,
+      "fim_segundos": 0,
+      "instrucao": ""
+    }
+  ],
+  "legendas": {
+    "estilo": "",
+    "cor_destaque": "",
+    "cor_contraste": "",
+    "palavras_destaque": []
+  },
+  "trilha": {
+    "emocao_alvo": "",
+    "estilo_musical": "",
+    "bpm_sugerido": 0,
+    "volume_falas_percentual": 25,
+    "momentos_subida": []
+  },
+  "broll": [
+    {
+      "timecode_inicio": "",
+      "descricao": "",
+      "fonte": ""
+    }
+  ]
+}

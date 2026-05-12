@@ -1,0 +1,13 @@
+{
+  "name": "skill-de-editor",
+  "version": "0.1.0",
+  "description": "Plugin multiagente de direcao de edicao de video curto em PT-BR. Recebe roteiro e formato, produz plano de edicao detalhado para CapCut, DaVinci, Premiere ou bento-editor.",
+  "author": {
+    "name": "Me Chame de Bento",
+    "url": "https://github.com/srbentostk"
+  },
+  "repository": "https://github.com/srbentostk/skill-de-editor",
+  "license": "MIT",
+  "keywords": ["claude-code", "plugin", "edicao", "video", "criador-de-conteudo", "portugues-brasil"],
+  "skills": "./skills"
+}
